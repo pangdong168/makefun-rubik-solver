@@ -1,0 +1,6 @@
+min2phase.js by Shuang Chen (Chen Shuang), Copyright (C) 2023.
+Source: https://github.com/cs0x7f/min2phase.js
+Fetched master 2026-11-30. Original source SHA256: d2290b47ccf0619ac9937d404ad2762eb0b9306d55a44b95be2f5a770a7ed550
+Upstream README offers GPLv3-or-later and MIT. This candidate conservatively uses GPL-3.0-or-later with full source and license included.
+Modifications: unused randomCube function/export removed to eliminate random-number code; attribution header added.
+Local wrapper main.ts: deterministic fixed-probe driver and file interface, GPL-3.0-or-later. No claim of original authorship of the solver.
